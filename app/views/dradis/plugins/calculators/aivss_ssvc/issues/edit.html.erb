@@ -35,14 +35,14 @@
           data-aivss-ssvc-config="<%= Dradis::Plugins::Calculators::AIVSSSSVC::V1::FRONTEND_CONFIG.to_json %>"
           data-aivss-ssvc-fields-url="<%= calculators_aivss_ssvc_fields_path %>"
         >
-          <ul class="nav nav-pills w-100" id="aivss-ssvc-tabs">
+          <ul class="nav nav-pills nav-justified" data-controller="nav-pills">
             <li class="nav-item">
               <a href="#aivss-ssvc-edit-inputs" data-bs-toggle="pill" class="nav-link active">Inputs</a>
             </li>
             <li class="nav-item">
               <a href="#aivss-ssvc-edit-factors" data-bs-toggle="pill" class="nav-link">Capability Factors</a>
             </li>
-            <li class="nav-item pull-right">
+            <li class="nav-item">
               <a href="#aivss-ssvc-edit-result" data-bs-toggle="pill" class="nav-link">
                 Result: <span data-behavior="aivss-ssvc-risk-score">0</span>
                 (<span data-behavior="aivss-ssvc-outcome-text">-</span>)
